@@ -34,6 +34,14 @@ teardown ()
   assert_equal "${BOOST_API_ENDPOINT}" "true"
 }
 
+@test "init.config.cli BOOST_API_ENDPOINT undefined" {
+  unset BOOST_API_ENDPOINT
+  unset BUILDKITE_PLUGIN_BOOSTSEC_SCANNER_API_ENDPOINT
+  init.config
+
+  assert [ -z "${BOOST_API_ENDPOINT+x}" ]
+}
+
 @test "init.config.cli BOOST_API_TOKEN defined" {
   export BOOST_API_TOKEN=""
   export BUILDKITE_PLUGIN_BOOSTSEC_SCANNER_API_TOKEN="true"
