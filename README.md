@@ -34,7 +34,7 @@ Additional CLI args to pass to the `boost` cli.
 
 ### `api_endpoint` (Optional, string)
 
-Overrides the API endpoint url. Defaults to the API token's region (production for legacy tokens).
+Overrides the API endpoint url. If unset, the boost CLI resolves the endpoint from the API token's region (production for legacy tokens).
 
 ### `api_token` (Required, string)
 
