@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased - [Github](https://github.com/boostsecurityio/boostsec-scanner-buildkite-plugin/compare/v4.0.4..HEAD)
 
+- Stop declaring a production default for api\_endpoint; the CLI resolves it from the API token
 
 ## v4.0.4 - 2023-02-10 - [Github](https://github.com/boostsecurityio/boostsec-scanner-github/compare/v4.0.3...v4.0.4)
 
